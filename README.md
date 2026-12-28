@@ -1,6 +1,8 @@
 # 本地 TTS 角色工具
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/local-tts-roleplay-tools.html)
+
+## 本地 Qwen3-TTS 怎么按角色切换音色？
 
 用一份角色配置管理音色样本、系统提示和对话模型，再把选中的角色传给本地 Qwen3-TTS 处理器。
 

@@ -1,6 +1,8 @@
 # Local TTS Character Registry
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/local-tts-roleplay-tools.html)
+
+## How can I switch speaker profiles in a local Qwen3-TTS setup?
 
 Keep each character’s voice sample, system prompt and chat model in one registry. Pass the selected profile to a local Qwen3-TTS handler.
 
